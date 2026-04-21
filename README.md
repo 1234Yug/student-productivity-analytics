@@ -77,3 +77,12 @@ python -m streamlit run app/dashboard.py
   - Study hours per subject
   - Productivity level distribution
   - Study-hours trend over time
+
+## Enhanced Dashboard Elements
+
+- Extra filters: productivity level and date range
+- Additional KPIs: total break hours, top focus subject, session count, study/break ratio
+- Extra charts:
+  - Study vs break pattern by day
+  - Study-time vs productivity correlation
+- Data table with CSV download for filtered records
