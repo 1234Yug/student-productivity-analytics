@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.log
+.DS_Store
+Thumbs.db
+
+# Streamlit local settings
+.streamlit/secrets.toml
+
+# Build / output artifacts
+outputs/*
+!outputs/.gitkeep
